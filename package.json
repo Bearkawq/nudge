@@ -1,0 +1,10 @@
+{
+  "name": "nudge-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A tiny course-correction button for long AI chats.",
+  "scripts": {
+    "check": "node --check content.js && python3 -m json.tool manifest.json >/dev/null",
+    "package": "mkdir -p dist && zip -r dist/nudge-extension.zip manifest.json content.js README.md PRIVACY.md LICENSE package.json -x 'dist/*'"
+  }
+}
